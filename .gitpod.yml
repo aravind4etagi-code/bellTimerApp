@@ -1,0 +1,8 @@
+image:
+  file: .gitpod.Dockerfile
+
+tasks:
+  - name: Setup Android SDK
+    init: |
+      sdkmanager --install "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+    command: ./gradlew build
